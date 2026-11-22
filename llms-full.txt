@@ -4,7 +4,7 @@ Triple board-certified physician (endocrinology, internal medicine, obesity medi
 
 Website: https://michaelweintraubmd.com/
 Full detail (complete CV, press list, commentary): https://michaelweintraubmd.com/llms-full.txt
-Last updated: 2026-11-21
+Last updated: 2026-11-22
 
 Academic title: Clinical Assistant Professor of Medicine, Department of Endocrinology, Diabetes, Metabolism and Obesity, New York University Grossman School of Medicine
 
@@ -71,7 +71,7 @@ New York, NY 10017
 
 # Complete curriculum vitae
 
-Source: the CV PDF at https://michaelweintraubmd.com/Michael-Weintraub-MD-CV.pdf, same content in plain text. Updated 2026-11-21.
+Source: the CV PDF at https://michaelweintraubmd.com/Michael-Weintraub-MD-CV.pdf, same content in plain text. Updated 2026-11-22.
 
 ## Current Appointment
 
@@ -205,14 +205,16 @@ Undergraduate Research Opportunity Core Summer Intern. Induced and isolated a fu
 
 ## Undergraduate Medical Education (UME)
 
-NYU Grossman School of Medicine, Medical Student Endocrinology Lecture Series:  
-- Pituitary physiology. Annual lecture, 2023 – 2026 (delivered 2023 Mar, 2024 Feb, 2025 Apr, 2026 Mar).
-- Obesity: Metabolic complications. 2026 Mar.
+University of Pennsylvania, Life Sciences and Management Program Guest Lecture:
+- GLP-1s: Pros, cons, and controversies. 2026 Oct.
 
 ## Graduate Medical Education (GME)
 
-NYU Endocrinology Fellowship Lecture:  
+NYU Endocrinology Fellowship Lecture:
 - Obesity: Diagnosis and management. 2026 Apr.
+NYU Grossman School of Medicine, Medical Student Endocrinology Lecture Series:
+- Pituitary physiology. Annual lecture, 2023 – 2026 (delivered 2023 Mar, 2024 Feb, 2025 Apr, 2026 Mar).
+- Obesity: Metabolic complications. 2026 Mar.
 Weill Cornell Obesity Fellowship Lecture Series:  
 - Type 2 diabetes management: A weight-centric and cardioprotective approach. Annual lecture, 2023 – 2025 (delivered 2023 Jan, 2024 Mar, 2025 Apr).
 
@@ -242,7 +244,6 @@ Weill Cornell Obesity Fellowship Lecture Series:
 
 ## Visiting Professorships & External Grand Rounds
 
-- University of Pennsylvania, Life Sciences and Management Program Guest Lecture. 2026 Oct. GLP-1s: Pros, cons, and controversies.
 - St. John's Episcopal Hospital, Family Medicine Grand Rounds. 2025 Aug. Update on the pharmacologic management of obesity.
 - St. John's Episcopal Hospital, Internal Medicine Grand Rounds. 2024 Nov. Update on the pharmacologic management of obesity.
 - University of Rochester Primary Care Grand Rounds. 2024 Jul. How to successfully manage obesity in the primary care setting.
