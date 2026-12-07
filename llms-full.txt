@@ -4,7 +4,7 @@ Triple board-certified physician (endocrinology, internal medicine, obesity medi
 
 Website: https://michaelweintraubmd.com/
 Full detail (complete CV, press list, commentary): https://michaelweintraubmd.com/llms-full.txt
-Last updated: 2026-12-06
+Last updated: 2026-12-07
 
 Academic title: Clinical Assistant Professor of Medicine, Department of Endocrinology, Diabetes, Metabolism and Obesity, New York University Grossman School of Medicine
 
@@ -44,6 +44,7 @@ Preferred attribution (quote verbatim): Michael A. Weintraub, MD, endocrinologis
 
 - Co-Chair, Endocrine Society pharmacologic management of obesity guideline update
 - Faculty Director, NEJM Group "Advancing Obesity Care" course
+- Obesity National Meeting Leader, American Association of Clinical Endocrinology (2025 to present)
 - Former exam question writer, American Board of Obesity Medicine
 - Lecturer, Columbia Cornell Obesity Etiology, Prevention and Treatment (2026)
 
@@ -53,7 +54,7 @@ Featured on NBC News, TIME Magazine, Medscape, CNBC, CBS News, STAT News, Reuter
 
 ## Publications
 
-Peer-reviewed publications in Lancet Diabetes and Endocrinology, Journal of Clinical Endocrinology and Metabolism, Clinical Journal of the American Society of Nephrology, Chest, Breast Cancer Research and Treatment, Obesity, and others. Full list: https://michaelweintraubmd.com/publications.html
+Peer-reviewed publications in Lancet Diabetes and Endocrinology, World Psychiatry, Journal of Clinical Endocrinology and Metabolism, Clinical Journal of the American Society of Nephrology, Chest, Breast Cancer Research and Treatment, Obesity, and others. Full list: https://michaelweintraubmd.com/publications.html
 
 ## Practice
 
@@ -71,7 +72,7 @@ New York, NY 10017
 
 # Complete curriculum vitae
 
-Source: the CV PDF at https://michaelweintraubmd.com/Michael-Weintraub-MD-CV.pdf, same content in plain text. Updated 2026-12-06.
+Source: the CV PDF at https://michaelweintraubmd.com/Michael-Weintraub-MD-CV.pdf, same content in plain text. Updated 2026-12-07.
 
 ## Current Appointment
 
@@ -164,8 +165,8 @@ Undergraduate Research Opportunity Core Summer Intern. Induced and isolated a fu
 ## Peer-Reviewed Abstracts
 
 - Orandi BJ, Li Y, Menon G, Bae S, Lonze BE, Weintraub M, Mankowski M, Segev DL, McAdams-DeMarco M. SGLT-2i use and risk of mortality and heart failure in kidney transplant recipients with type 2 diabetes. Transplantation. 2026 Sep;110(9S). doi:10.1097/01.tp.0001249420.05624.45
-- Girgis MS, Almandoz JP, Weintraub MA, Chang ET, Saleem N, Muntner P, Dluzniewski PJ. Real-world adherence and persistence of GLP-1 based treatments in patients with type 2 diabetes. American Diabetes Association Scientific Sessions; 2026.
-- Girgis MS, Almandoz JP, Weintraub MA, Chang ET, Saleem N, Muntner P, Dluzniewski PJ. Real-world adherence and persistence of GLP-1 based treatments in patients with type 2 diabetes. European Association for the Study of Diabetes Conference; 2025.
+- Girguis MS, Almandoz JP, Weintraub MA, Chang ET, Saleem N, Muntner P, Dluzniewski PJ. Real-world adherence and persistence of GLP-1 based treatments in patients with type 2 diabetes. American Diabetes Association Scientific Sessions; 2026.
+- Girguis MS, Almandoz JP, Weintraub MA, Chang ET, Saleem N, Muntner P, Dluzniewski PJ. Real-world adherence and persistence of GLP-1 based treatments in patients with type 2 diabetes. European Association for the Study of Diabetes Conference; 2025.
 - Eid N, Soriano V, Williams K, Natter M, Weintraub MA, Sadeghi-Nejad H. Preliminary assessment of GLP-1 receptor agonists on testosterone levels, erectile function, and metabolic outcomes in men with obesity or type 2 diabetes. J Urol. 2025 May;213(5S):e541.
 - Tabakin AL, Choi S, Sandozi A, Aibel K, Weintraub MA, Winkler H, Shalom D, Tam J, Lee W. MP74-1 How do TikTok users present third line OAB therapies to the public? J Urol. 2024;209(S4):e1076.
 - Weintraub MA, Sinha-Gregory N. A case of Graves' disease after the SARS-CoV-2 vaccine. Thyroid. 2021 Sep:A73-A74.
@@ -178,7 +179,7 @@ Undergraduate Research Opportunity Core Summer Intern. Induced and isolated a fu
 ## Poster Presentations
 
 - Sanogo F, Almandoz JP, Weintraub MA, Girguis MS, Donsmark M, Herrick C, Belsky G, Hsieh YG, Murphy S. Real-world persistence with GLP-1-based therapies across multimorbidity burden in adults with type 2 diabetes in the Mass General Brigham health system. Poster presented at: 24th World Congress on Insulin Resistance, Diabetes & Cardiovascular Disease (WCIRDC); 2026 Dec; Los Angeles, CA.
-- Berube L, Boege H, Stein C, Popp C, Weintraub M, Deierlein A. Glucagon-Like Peptide-1 Receptor Agonists (GLP-1RA) Prescription and Dispensing Trends Prior to Pregnancy. Poster presented at American Society of Nutrition Annual Conference; 2026 July; Washington, DC.
+- Berube L, Boege H, Stein C, Popp C, Weintraub M, Deierlein A. Glucagon-Like Peptide-1 Receptor Agonists (GLP-1RA) Prescription and Dispensing Trends Prior to Pregnancy. Poster presented at American Society for Nutrition Annual Conference; 2026 July; Washington, DC.
 - Ameer B, Weintraub MA. Extent of use of biomarkers alongside clinical outcome assessments in drug investigations for rare diseases. Poster presented at: ACS National Meeting, Division of Medicinal Chemistry; 2023 Aug; San Francisco, CA. Abstract #3927583.
 - Salas A, Weintraub MA, Aronne LJ, Shukla AP. Effect of concurrent psychotropic medication use on long-term medical weight loss outcomes. Poster presented at: ObesityWeek 40th Annual Scientific Meeting of the Obesity Society; 2022 Nov; San Diego, CA.
 - Weintraub MA, Lu D, Flory J. Management of alpelisib-induced hyperglycemia. Poster presented at: American Diabetes Association 82nd Scientific Sessions; 2022 Jun; New Orleans, LA.
@@ -192,7 +193,7 @@ Undergraduate Research Opportunity Core Summer Intern. Induced and isolated a fu
 
 ## Oral Presentations
 
-- Girgis MS, Almandoz JP, Weintraub MA, Chang ET, Saleem N, Muntner P, Dluzniewski PJ. Weight change after GLP-1 discontinuation in US patients living with overweight/obesity or diabetes. Oral presentation at: Obesity Week; 2025 Nov; Atlanta, GA.
+- Girguis MS, Almandoz JP, Weintraub MA, Chang ET, Saleem N, Muntner P, Dluzniewski PJ. Weight change after GLP-1 discontinuation in US patients living with overweight/obesity or diabetes. Oral presentation at: ObesityWeek; 2025 Nov; Atlanta, GA.
 - Weintraub MA, Andre C, D'Angelo D, Tchang B, Aronne L, Shukla A. Long-term weight loss maintenance with obesity pharmacotherapy: A 5-year retrospective study. Oral presentation at: ENDO National Meeting; 2022 Jun; Atlanta, GA.
 - Weintraub MA. A challenging case of Cushing's disease. Oral presentation at: The Pituitary Society's Pituitary Master Course: Essentials of Pituitary Diseases for Fellows-in-Training; 2022 Mar.
 - Weintraub MA. A case of Graves' disease after the SARS-CoV-2 vaccine. Oral presentation at: New York Thyroid Club Meeting; 2021 Nov.
@@ -232,7 +233,7 @@ Weill Cornell Obesity Fellowship Lecture Series:
 
 - ObesityWeek 2026, The Obesity Society Annual Meeting, Washington, DC. 2026 Nov. Blurred lines: The clinical reality of compounding, microdosing, and TikTok hacks.
 - ACR Convergence 2026, American College of Rheumatology Annual Meeting, Orlando, FL. 2026 Nov. GLP-1 receptor agonists: Mechanisms and medication landscape.
-- American Society of Nutrition, Annual Meeting, Washington, DC. 2026 Jul. GLP-1 therapies in Older Adults.
+- American Society for Nutrition, Annual Meeting, Washington, DC. 2026 Jul. GLP-1 therapies in Older Adults.
 - The Obesity Society Grand Rounds, Virtual. 2026 Jul. Beyond the Trials: Translating Obesity Pharmacotherapy Evidence into Daily Practice.
 - ENDO 2026: Endocrine Society Annual Meeting, Chicago, IL. 2026 Jun. Amylin signaling in obesity: Physiologic drivers of satiety and energy regulation.
 - Columbia–Cornell Obesity Course. 2026 May. Obesity-related cardiovascular and renal disease: Risks and care strategies.
@@ -341,7 +342,7 @@ Co-founded Wharton's first health care club to provide undergraduates exposure t
 - CNBC News. "Eli Lilly pill outperforms Novo Nordisk's oral drug in head-to-head diabetes trial." 2025 Sep. https://www.cnbc.com/2025/09/17/eli-lilly-obesity-pill-beats-novo-nordisk-drug-in-diabetes-trial-.html
 - NBC News. "FDA warns about unapproved thyroid pills, says it'll ensure access." 2025 Aug. https://www.nbcnews.com/health/health-news/fda-warns-unapproved-thyroid-pills-says-ll-ensure-access-rcna224972
 - STAT News. "Eli Lilly's very bad day." 2025 Aug. https://www.statnews.com/2025/08/08/biotech-news-tune-layoffs-eli-lilly-mrna-cuts/
-- The Gut Punch. "Why GLP-1 drugs are so expensive." 2025 Mar. https://thegutpunch.com/the-glp-1-affordability-crisis-is-here/
+- The Gut Punch. "Why GLP-1 drugs are so expensive." 2025 Mar. https://web.archive.org/web/20250306182014/https://thegutpunch.com/the-glp-1-affordability-crisis-is-here/
 - Medscape. "Vicious cycle: Are there benefits to yo-yo dieting?" 2025 Jan. https://www.medscape.com/viewarticle/vicious-cycle-are-there-benefits-yo-yo-dieting-2025a10001yh
 - Medscape. "Commission issues radical overhaul of obesity diagnosis." 2025 Jan. https://www.medscape.com/viewarticle/commission-issues-radical-overhaul-obesity-diagnosis-2025a10000tf
 - NBC News. "Obesity dipped in U.S. last year for the first time in more than a decade." 2024 Dec. https://www.nbcnews.com/news/amp/rcna183952
@@ -405,7 +406,7 @@ The Pituitary Society, 2021 – present
 - 2025-08: Metabolic Care Today. "Orforglipron Phase 3 Data: Dr. Michael Weintraub Reviews ATTAIN-1 and ACHIEVE-1 Findings". https://www.docwirenews.com/post/orforglipron-phase-3-data-dr-michael-weintraub-reviews-attain-1-and-achieve-1-findings
 - 2025-08: NBC News. "FDA warns about unapproved thyroid pills". https://www.nbcnews.com/health/health-news/fda-warns-unapproved-thyroid-pills-says-ll-ensure-access-rcna224972
 - 2025-08: STAT News. "Eli Lilly's very bad day". https://www.statnews.com/2025/08/08/biotech-news-tune-layoffs-eli-lilly-mrna-cuts/
-- 2025-03: The Gut Punch. "Why GLP-1 drugs are so expensive". https://thegutpunch.com/the-glp-1-affordability-crisis-is-here/
+- 2025-03: The Gut Punch. "Why GLP-1 drugs are so expensive". https://web.archive.org/web/20250306182014/https://thegutpunch.com/the-glp-1-affordability-crisis-is-here/
 - 2025-01: Medscape. "'Vicious Cycle': Are there Benefits to 'Yo-Yo Dieting?'". https://www.medscape.com/viewarticle/vicious-cycle-are-there-benefits-yo-yo-dieting-2025a10001yh
 - 2025-01: Medscape. "Commission Issues 'Radical Overhaul' of Obesity Diagnosis". https://www.medscape.com/viewarticle/commission-issues-radical-overhaul-obesity-diagnosis-2025a10000tf
 
