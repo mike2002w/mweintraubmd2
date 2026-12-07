@@ -4,7 +4,7 @@ Triple board-certified physician (endocrinology, internal medicine, obesity medi
 
 Website: https://michaelweintraubmd.com/
 Full detail (complete CV, press list, commentary): https://michaelweintraubmd.com/llms-full.txt
-Last updated: 2026-11-22
+Last updated: 2026-12-06
 
 Academic title: Clinical Assistant Professor of Medicine, Department of Endocrinology, Diabetes, Metabolism and Obesity, New York University Grossman School of Medicine
 
@@ -71,7 +71,7 @@ New York, NY 10017
 
 # Complete curriculum vitae
 
-Source: the CV PDF at https://michaelweintraubmd.com/Michael-Weintraub-MD-CV.pdf, same content in plain text. Updated 2026-11-22.
+Source: the CV PDF at https://michaelweintraubmd.com/Michael-Weintraub-MD-CV.pdf, same content in plain text. Updated 2026-12-06.
 
 ## Current Appointment
 
@@ -177,7 +177,7 @@ Undergraduate Research Opportunity Core Summer Intern. Induced and isolated a fu
 
 ## Poster Presentations
 
-- Sanogo F, Almandoz JP, Weintraub MA, Girguis MS, Donsmark M, Herrick C, Belsky G, Hsieh YG, Murphy S. Real-world persistence with GLP-1-based therapies across multimorbidity burden in adults with type 2 diabetes in the Mass General Brigham health system. Poster presentation at: 24th World Congress on Insulin Resistance, Diabetes & Cardiovascular Disease (WCIRDC); 2026 Dec; Los Angeles, CA.
+- Sanogo F, Almandoz JP, Weintraub MA, Girguis MS, Donsmark M, Herrick C, Belsky G, Hsieh YG, Murphy S. Real-world persistence with GLP-1-based therapies across multimorbidity burden in adults with type 2 diabetes in the Mass General Brigham health system. Poster presented at: 24th World Congress on Insulin Resistance, Diabetes & Cardiovascular Disease (WCIRDC); 2026 Dec; Los Angeles, CA.
 - Berube L, Boege H, Stein C, Popp C, Weintraub M, Deierlein A. Glucagon-Like Peptide-1 Receptor Agonists (GLP-1RA) Prescription and Dispensing Trends Prior to Pregnancy. Poster presented at American Society of Nutrition Annual Conference; 2026 July; Washington, DC.
 - Ameer B, Weintraub MA. Extent of use of biomarkers alongside clinical outcome assessments in drug investigations for rare diseases. Poster presented at: ACS National Meeting, Division of Medicinal Chemistry; 2023 Aug; San Francisco, CA. Abstract #3927583.
 - Salas A, Weintraub MA, Aronne LJ, Shukla AP. Effect of concurrent psychotropic medication use on long-term medical weight loss outcomes. Poster presented at: ObesityWeek 40th Annual Scientific Meeting of the Obesity Society; 2022 Nov; San Diego, CA.
@@ -264,8 +264,6 @@ Weill Cornell Obesity Fellowship Lecture Series:
 
 ## Leadership Experience
 
-American Diabetes Association Greater NJ/NY Executive Leadership Team  2026 – present  
-Member of the leadership team to direct the programming for State of Diabetes: New York City, October 2026.  
 Obesity National Meeting Leader, American Association of Clinical Endocrinology  2025 – present  
 Develops the clinical congress portion of the Annual Meeting, including selecting speakers and determining topics for general sessions, workshops, and satellite symposia.  
 Editorial Board Member, Metabolic Care Today  2025 – present  
