@@ -4,7 +4,7 @@ Triple board-certified physician (endocrinology, internal medicine, obesity medi
 
 Website: https://michaelweintraubmd.com/
 Full detail (complete CV, press list, commentary): https://michaelweintraubmd.com/llms-full.txt
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 
 Academic title: Clinical Assistant Professor of Medicine, Department of Endocrinology, Diabetes, Metabolism and Obesity, New York University Grossman School of Medicine
 
@@ -136,44 +136,44 @@ Undergraduate Research Opportunity Core Summer Intern. Induced and isolated a fu
 
 ## Peer-Reviewed Publications
 
-- Keshen A, Koning E, Allison KC, Amaro A, Bartel S, Belliveau P, … Weintraub MA, et al. Consensus-based clinical and research recommendations for use of glucagon-like peptide-1 receptor agonists in the context of eating disorders: a modified Delphi study. World Psychiatry. 2026 Oct;25(3):465-474.
-- Berube LT, Weintraub MA, Boege HL, Stein CR, Deierlein AL. Glucagon-like peptide-1 receptor agonists: Considerations for treating preconception obesity. Obesity. 2026 May;34 Suppl 2:13-15.
-- Muniyappa R, Chukir T, Desai D, Weintraub MA, Corrigan MD, Gianchandani R, Rothberg AE. Defining disease or delaying care? A conceptual and clinical appraisal of the Lancet obesity framework. J Clin Endocrinol Metab. 2026 May;111(6):1503-1512.
-- Orandi BJ, Chen Y, Li Y, Charytan D, Lentine KL, Lee BP, Ali N, DeMarco MP, Weintraub MA, Bae S, Lonze BE, Ren-Fielding CJ, Lofton H, Gujral A, Segev DL, McAdams-DeMarco M. GLP-1 receptor agonist outcomes, safety, and body mass index change in a national cohort of patients on dialysis. Clin J Am Soc Nephrol. 2025 Jun 17;20(8):1100-1110.
-- Orandi B, Chen Y, Li Y, Metoyer G, Lentine K, Weintraub MA, Bae S, Ali N, Lonze B, Ren-Fielding C, Lofton H, Gujral A, Segev D, McAdams-DeMarco M. GLP-1 receptor agonists in kidney transplant recipients with pre-existing diabetes: A retrospective cohort study. Lancet Diabetes Endocrinol. 2025 Mar.
-- Ayappa I, Laumbach R, Black K, Weintraub MA, Agarwala P, Twumasi A, Sanders H, Udasin I, Harrison D, de la Hoz R, Chen Y, Chitkara N, Mullins A, Castillo HR, Rapoport D, Lu S, Sunderram J. Nasal resistance and inflammation: Mechanisms for obstructive sleep apnea from chronic rhinosinusitis. J Clin Sleep Med. 2024 Oct 1;20(10):1627-1636.
-- Tabakin AL, Choi S, Sandozi A, Aibel K, Weintraub MA, Winkler HA, Shalom DF, Tam J, Lee W. Third-line overactive bladder therapies on TikTok: What does the public learn? Urogynecology (Phila). 2024 Jun;30(6):557-563.
-- Weintraub MA, Liu D, DeMatteo R, Goncalves MD, Flory JH. Sodium-glucose cotransporter-2 inhibitors for hyperglycemia in phosphoinositide 3-kinase pathway inhibition. Breast Cancer Res Treat. 2023 Sep;203(1):85-93.
-- Weintraub MA, D'Angelo D, Tchang BG, Sahagun AD, Andre C, Aronne LJ, Shukla AP. Five-year weight loss maintenance with obesity pharmacotherapy. J Clin Endocrinol Metab. 2023;108(9):e832-e841.
-- Liu D, Weintraub MA, Garcia C, Goncalves M, Harding JJ, Harnincar S, Casas A, Sisk AE, Drilon A, Jhaveri K, Flory J. Characterization, management, and risk factors of hyperglycemia during PI3K or AKT inhibitor treatment. Cancer Med. 2022 Feb.
-- Weintraub MA, Ameer B, Sinha-Gregory N. Graves' disease following the SARS-CoV-2 vaccine: Case series. J Investig Med High Impact Case Rep. 2021 Dec.
-- Ameer B, Weintraub MA. Dosing common medications in hospitalized pediatric patients with obesity: A review. Obesity. 2020;28:1013-1022.
-- Weintraub MA, Nandiraju D, Shirodkar MA. Case report of pseudohypoglycemia in a patient with leukocytosis. The Medicine Forum. 2019 Jun;20(1):10.
+- Keshen A, Koning E, Allison KC, Amaro A, Bartel S, Belliveau P, … Weintraub MA, et al. Consensus-based clinical and research recommendations for use of glucagon-like peptide-1 receptor agonists in the context of eating disorders: a modified Delphi study. World Psychiatry. 2026 Oct;25(3):465-474. doi:10.1002/wps.70096
+- Berube LT, Weintraub MA, Boege HL, Stein CR, Deierlein AL. Glucagon-like peptide-1 receptor agonists: Considerations for treating preconception obesity. Obesity. 2026 May;34 Suppl 2:13-15. doi:10.1002/oby.70210
+- Muniyappa R, Chukir T, Desai D, Weintraub MA, Corrigan MD, Gianchandani R, Rothberg AE. Defining disease or delaying care? A conceptual and clinical appraisal of the Lancet obesity framework. J Clin Endocrinol Metab. 2026 May;111(6):1503-1512. doi:10.1210/clinem/dgag097
+- Orandi BJ, Chen Y, Li Y, Charytan D, Lentine KL, Lee BP, Ali N, DeMarco MP, Weintraub MA, Bae S, Lonze BE, Ren-Fielding CJ, Lofton H, Gujral A, Segev DL, McAdams-DeMarco M. GLP-1 receptor agonist outcomes, safety, and body mass index change in a national cohort of patients on dialysis. Clin J Am Soc Nephrol. 2025 Jun 17;20(8):1100-1110. doi:10.2215/CJN.0000000750
+- Orandi B, Chen Y, Li Y, Metoyer G, Lentine K, Weintraub MA, Bae S, Ali N, Lonze B, Ren-Fielding C, Lofton H, Gujral A, Segev D, McAdams-DeMarco M. GLP-1 receptor agonists in kidney transplant recipients with pre-existing diabetes: A retrospective cohort study. Lancet Diabetes Endocrinol. 2025 Mar. doi:10.1016/S2213-8587(24)00371-1
+- Ayappa I, Laumbach R, Black K, Weintraub MA, Agarwala P, Twumasi A, Sanders H, Udasin I, Harrison D, de la Hoz R, Chen Y, Chitkara N, Mullins A, Castillo HR, Rapoport D, Lu S, Sunderram J. Nasal resistance and inflammation: Mechanisms for obstructive sleep apnea from chronic rhinosinusitis. J Clin Sleep Med. 2024 Oct 1;20(10):1627-1636. doi:10.5664/jcsm.11216
+- Tabakin AL, Choi S, Sandozi A, Aibel K, Weintraub MA, Winkler HA, Shalom DF, Tam J, Lee W. Third-line overactive bladder therapies on TikTok: What does the public learn? Urogynecology (Phila). 2024 Jun;30(6):557-563. doi:10.1097/SPV.0000000000001431
+- Weintraub MA, Liu D, DeMatteo R, Goncalves MD, Flory JH. Sodium-glucose cotransporter-2 inhibitors for hyperglycemia in phosphoinositide 3-kinase pathway inhibition. Breast Cancer Res Treat. 2023 Sep;203(1):85-93. doi:10.1007/s10549-023-07110-y
+- Weintraub MA, D'Angelo D, Tchang BG, Sahagun AD, Andre C, Aronne LJ, Shukla AP. Five-year weight loss maintenance with obesity pharmacotherapy. J Clin Endocrinol Metab. 2023;108(9):e832-e841. doi:10.1210/clinem/dgad100
+- Liu D, Weintraub MA, Garcia C, Goncalves M, Harding JJ, Harnincar S, Casas A, Sisk AE, Drilon A, Jhaveri K, Flory J. Characterization, management, and risk factors of hyperglycemia during PI3K or AKT inhibitor treatment. Cancer Med. 2022 Feb. doi:10.1002/cam4.4579
+- Weintraub MA, Ameer B, Sinha-Gregory N. Graves' disease following the SARS-CoV-2 vaccine: Case series. J Investig Med High Impact Case Rep. 2021 Dec. doi:10.1177/23247096211063356
+- Ameer B, Weintraub MA. Dosing common medications in hospitalized pediatric patients with obesity: A review. Obesity. 2020;28:1013-1022. doi:10.1002/oby.22739
+- Weintraub MA, Nandiraju D, Shirodkar MA. Case report of pseudohypoglycemia in a patient with leukocytosis. The Medicine Forum. 2019 Jun;20(1):10. doi:10.29046/tmf.020.1.006
 - Tabakin AL, Weintraub MA, Radadia KD, Salazar CG, Sadimin E, Singer EA. Metastatic retroperitoneal paraganglioma: Case report and review of the literature. Clin Oncol (Belmont). 2019;4:1589.
-- Sunderram J, Weintraub MA, Black K, et al. Chronic rhinosinusitis is an independent risk factor for OSA in World Trade Center responders. Chest. 2019 Feb;155(2):375-83.
-- Ameer B, Weintraub MA. Pediatric obesity: Influence on drug dosing and therapeutics. J Clin Pharmacol. 2018 Oct;58(Suppl 10):S94-S107.
-- Weintraub MA. Roth spots in endocarditis case presentation. The Medicine Forum. 2018 Jun;19(1):9.
-- Scheving LA, Zhang X, Stevenson MC, Weintraub MA, et al. Loss of hepatocyte ERBB3 but not EGFR impairs hepatocarcinogenesis. Am J Physiol Gastrointest Liver Physiol. 2015 Dec 15;309(12):942.
+- Sunderram J, Weintraub MA, Black K, et al. Chronic rhinosinusitis is an independent risk factor for OSA in World Trade Center responders. Chest. 2019 Feb;155(2):375-83. doi:10.1016/j.chest.2018.10.015
+- Ameer B, Weintraub MA. Pediatric obesity: Influence on drug dosing and therapeutics. J Clin Pharmacol. 2018 Oct;58(Suppl 10):S94-S107. doi:10.1002/jcph.1092
+- Weintraub MA. Roth spots in endocarditis case presentation. The Medicine Forum. 2018 Jun;19(1):9. doi:10.29046/tmf.019.1.005
+- Scheving LA, Zhang X, Stevenson MC, Weintraub MA, et al. Loss of hepatocyte ERBB3 but not EGFR impairs hepatocarcinogenesis. Am J Physiol Gastrointest Liver Physiol. 2015 Dec 15;309(12):942. doi:10.1152/ajpgi.00089.2015
 - Weintraub MA. Letter from the editor. Penn Bioethics Journal. 2010 Fall;6(2):3.
 - Weintraub MA. Letter from the editor. Penn Bioethics Journal. 2010 Spring;6(1):1.
 
 ## Book Chapters
 
 - Weintraub MA, Schwartz TH, Henderson F Jr, Dobri GA. Pituitary tumors: Prolactinomas, Cushing disease, growth hormone-producing tumors, TSH-secreting tumors. In: Lange Endocrine Surgery: Clinical Diagnosis and Management. 1st ed. McGraw Hill; 2025. Chapter 63.
-- Ameer B, Weintraub MA. Drugs producing weight gain and clinical alternatives. In: Handbook of Obesity. 5th ed. CRC Press; 2024.
+- Ameer B, Weintraub MA. Drugs producing weight gain and clinical alternatives. In: Handbook of Obesity. 5th ed. CRC Press; 2024. doi:10.1201/9781003432807-31
 
 ## Peer-Reviewed Abstracts
 
 - Orandi BJ, Li Y, Menon G, Bae S, Lonze BE, Weintraub M, Mankowski M, Segev DL, McAdams-DeMarco M. SGLT-2i use and risk of mortality and heart failure in kidney transplant recipients with type 2 diabetes. Transplantation. 2026 Sep;110(9S). doi:10.1097/01.tp.0001249420.05624.45
 - Girguis MS, Almandoz JP, Weintraub MA, Chang ET, Saleem N, Muntner P, Dluzniewski PJ. Real-world adherence and persistence of GLP-1 based treatments in patients with type 2 diabetes. American Diabetes Association Scientific Sessions; 2026.
 - Girguis MS, Almandoz JP, Weintraub MA, Chang ET, Saleem N, Muntner P, Dluzniewski PJ. Real-world adherence and persistence of GLP-1 based treatments in patients with type 2 diabetes. European Association for the Study of Diabetes Conference; 2025.
-- Eid N, Soriano V, Williams K, Natter M, Weintraub MA, Sadeghi-Nejad H. Preliminary assessment of GLP-1 receptor agonists on testosterone levels, erectile function, and metabolic outcomes in men with obesity or type 2 diabetes. J Urol. 2025 May;213(5S):e541.
-- Tabakin AL, Choi S, Sandozi A, Aibel K, Weintraub MA, Winkler H, Shalom D, Tam J, Lee W. MP74-1 How do TikTok users present third line OAB therapies to the public? J Urol. 2024;209(S4):e1076.
+- Eid N, Soriano V, Williams K, Natter M, Weintraub MA, Sadeghi-Nejad H. Preliminary assessment of GLP-1 receptor agonists on testosterone levels, erectile function, and metabolic outcomes in men with obesity or type 2 diabetes. J Urol. 2025 May;213(5S):e541. doi:10.1097/01.ju.0001109900.23127.a9.11
+- Tabakin AL, Choi S, Sandozi A, Aibel K, Weintraub MA, Winkler H, Shalom D, Tam J, Lee W. MP74-1 How do TikTok users present third line OAB therapies to the public? J Urol. 2024;209(S4):e1076. doi:10.1097/ju.0000000000003348.16
 - Weintraub MA, Sinha-Gregory N. A case of Graves' disease after the SARS-CoV-2 vaccine. Thyroid. 2021 Sep:A73-A74.
-- Weintraub MA, Ameer B, Tabakin AL, Hyland KA. Challenges in estrogen therapy in male-to-female transition. American Association of Clinical Endocrinologists 29th Annual Scientific and Clinical Congress, Washington, DC, 2020 May. Abstract #785283. Endocr Pract. 2020;26(Suppl 2):178.
-- Weintraub MA, Nandiraju D. A case of familial hypocalciuric hypercalcemia. American Association of Clinical Endocrinologists 29th Annual Scientific and Clinical Congress, Washington, DC, 2020 May. Abstract #799571. Endocr Pract. 2020;26(Suppl 2):46.
-- Weintraub MA, Lessard K, Kouvatsos T. A case of intranasal fluticasone-induced adrenal insufficiency. American Association of Clinical Endocrinologists 29th Annual Scientific and Clinical Congress, Washington, DC, 2020 May. Abstract #781528. Endocr Pract. 2020;26(Suppl 2):196.
-- Weintraub MA, Nandiraju D, Shirodkar M. A case of pseudohypoglycemia in a patient with leukocytosis. American Association of Clinical Endocrinologists 28th Annual Scientific and Clinical Congress, Los Angeles, CA, 2019 Apr. Endocr Pract. 2019;25(Suppl 1).
+- Weintraub MA, Ameer B, Tabakin AL, Hyland KA. Challenges in estrogen therapy in male-to-female transition. American Association of Clinical Endocrinologists 29th Annual Scientific and Clinical Congress, Washington, DC, 2020 May. Abstract #785283. Endocr Pract. 2020;26(Suppl 2):178. doi:10.1016/s1530-891x(20)39425-8
+- Weintraub MA, Nandiraju D. A case of familial hypocalciuric hypercalcemia. American Association of Clinical Endocrinologists 29th Annual Scientific and Clinical Congress, Washington, DC, 2020 May. Abstract #799571. Endocr Pract. 2020;26(Suppl 2):46. doi:10.1016/s1530-891x(20)39475-1
+- Weintraub MA, Lessard K, Kouvatsos T. A case of intranasal fluticasone-induced adrenal insufficiency. American Association of Clinical Endocrinologists 29th Annual Scientific and Clinical Congress, Washington, DC, 2020 May. Abstract #781528. Endocr Pract. 2020;26(Suppl 2):196. doi:10.1016/s1530-891x(20)39421-0
+- Weintraub MA, Nandiraju D, Shirodkar M. A case of pseudohypoglycemia in a patient with leukocytosis. American Association of Clinical Endocrinologists 28th Annual Scientific and Clinical Congress, Los Angeles, CA, 2019 Apr. Endocr Pract. 2019;25(Suppl 1). doi:10.1016/s1530-891x(20)46758-8
 - Ameer B, Weintraub MA. Knowledge gaps about common drugs in obese pediatric patients. Clin Pharmacol Drug Dev. 2018 Sep;7(S1):69.
 
 ## Poster Presentations
