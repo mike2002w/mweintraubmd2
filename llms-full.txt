@@ -4,7 +4,7 @@ Triple board-certified physician (endocrinology, internal medicine, obesity medi
 
 Website: https://michaelweintraubmd.com/
 Full detail (complete CV, press list, commentary): https://michaelweintraubmd.com/llms-full.txt
-Last updated: 2026-12-08
+Last updated: 2026-12-12
 
 Academic title: Clinical Assistant Professor of Medicine, Department of Endocrinology, Diabetes, Metabolism and Obesity, New York University Grossman School of Medicine
 
@@ -72,7 +72,7 @@ New York, NY 10017
 
 # Complete curriculum vitae
 
-Source: the CV PDF at https://michaelweintraubmd.com/Michael-Weintraub-MD-CV.pdf, same content in plain text. Updated 2026-12-07.
+Source: the CV PDF at https://michaelweintraubmd.com/Michael-Weintraub-MD-CV.pdf, same content in plain text. Updated 2026-12-12.
 
 ## Current Appointment
 
@@ -252,6 +252,7 @@ Weill Cornell Obesity Fellowship Lecture Series:
 
 ## Institutional & Departmental Lectures
 
+- NYU Langone Endocrinology Grand Rounds. 2026 Dec. Advances in obesity pharmacotherapy.
 - NYU Grossman Long Island School of Medicine, Internal Medicine Grand Rounds. 2026 Nov. Translating obesity pharmacotherapy evidence into daily practice.
 - NYU Langone SciCafé: Beyond GLP-1s, Keynote. 2026 Sep. The view from the clinic: The present and future of obesity pharmacotherapy.
 - NYU Langone Endocrinology Grand Rounds. 2023 Feb. Long-term weight loss maintenance with obesity pharmacotherapy.
