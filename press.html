@@ -1755,10 +1755,6 @@
             margin-top: clamp(40px, 5vw, 64px);
             border-top: 1px solid var(--rule);
             padding-top: 28px;
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 20px 40px;
         }
         .outlets-label {
             font-size: 12px;
@@ -1766,18 +1762,23 @@
             letter-spacing: 0.14em;
             text-transform: uppercase;
             color: var(--muted);
+            margin-bottom: 26px;
         }
         .outlets-logos {
             --logo-unit: 1px;
-            display: flex;
-            flex-wrap: wrap;
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
             align-items: center;
-            gap: 20px 32px;
+            justify-items: start;
+            gap: 30px 24px;
         }
         .outlets-logos img {
             display: block;
             width: auto;
+            max-width: 100%;
             height: calc(var(--h, 20) * var(--logo-unit));
+            object-fit: contain;
+            object-position: left center;
             filter: brightness(0);
             opacity: 0.76;
             transition: filter 0.2s ease, opacity 0.2s ease;
@@ -1787,8 +1788,11 @@
         [data-theme="dark"] .outlets-logos img:hover { filter: brightness(0) invert(1); }
         [data-theme="dark"] .outlets-logos img { opacity: 0.82; }
         [data-theme="dark"] .outlets-logos img:hover { opacity: 1; }
+        @media (max-width: 900px) {
+            .outlets-logos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        }
         @media (max-width: 600px) {
-            .outlets-logos { --logo-unit: 0.86px; gap: 18px 28px; }
+            .outlets-logos { --logo-unit: 0.86px; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px 16px; }
         }
 
         /* ---------- Commentary ---------- */
@@ -2414,16 +2418,18 @@
             <div class="outlets">
                 <p class="outlets-label">As featured in</p>
                 <div class="outlets-logos">
-                    <img src="images/logos/nbc.svg" alt="NBC News" width="39" height="38" style="--h:38" decoding="async">
-                    <img src="images/logos/time.svg" alt="TIME" width="90" height="32" style="--h:32" decoding="async">
-                    <img src="images/logos/cbs.svg" alt="CBS News" width="51" height="32" style="--h:32" decoding="async">
-                    <img src="images/logos/cnbc.svg" alt="CNBC" width="55" height="44" style="--h:44" decoding="async">
-                    <img src="images/logos/reuters.svg" alt="Reuters" width="106" height="16" style="--h:16" decoding="async">
-                    <img src="images/logos/forbes.svg" alt="Forbes" width="91" height="21" style="--h:21" decoding="async">
-                    <img src="images/logos/stat.svg" alt="STAT News" width="68" height="20" style="--h:20" decoding="async">
-                    <img src="images/logos/medscape.svg" alt="Medscape" width="92" height="33" style="--h:33" decoding="async">
-                    <img src="images/logos/wired.svg" alt="WIRED" width="77" height="17" style="--h:17" decoding="async">
-                    <img src="images/logos/docwire.png" alt="DocWire News" width="63" height="32" style="--h:32" decoding="async">
+                    <img src="images/logos/nbc.svg" alt="NBC News" width="41" height="40" style="--h:40" decoding="async">
+                    <img src="images/logos/abc-news.svg" alt="ABC News" width="81" height="28" style="--h:28" decoding="async">
+                    <img src="images/logos/cbs.svg" alt="CBS News" width="127" height="17" style="--h:17" decoding="async">
+                    <img src="images/logos/cnbc.svg" alt="CNBC" width="58" height="46" style="--h:46" decoding="async">
+                    <img src="images/logos/time.svg" alt="TIME" width="81" height="25" style="--h:25" decoding="async">
+                    <img src="images/logos/newsweek.svg" alt="Newsweek" width="94" height="24" style="--h:24" decoding="async">
+                    <img src="images/logos/reuters.svg" alt="Reuters" width="111" height="28" style="--h:28" decoding="async">
+                    <img src="images/logos/forbes.svg" alt="Forbes" width="89" height="24" style="--h:24" decoding="async">
+                    <img src="images/logos/stat.svg" alt="STAT News" width="81" height="22" style="--h:22" decoding="async">
+                    <img src="images/logos/medscape.svg" alt="Medscape" width="110" height="26" style="--h:26" decoding="async">
+                    <img src="images/logos/wired.svg" alt="WIRED" width="95" height="19" style="--h:19" decoding="async">
+                    <img src="images/logos/docwire.png" alt="DocWire News" width="71" height="36" style="--h:36" decoding="async">
                 </div>
             </div>
         </div>
