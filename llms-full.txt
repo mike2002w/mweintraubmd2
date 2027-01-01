@@ -308,7 +308,12 @@ Co-founded Wharton's first health care club to provide undergraduates exposure t
 ## Live Media Appearances
 
 - Metabolic Care Today. "What clinicians need to know about compounding and microdosing GLP-1 products." 2026 Dec. https://www.docwirenews.com/videos/what-clinicians-need-to-know-about-compounding-and-microdosing-glp-1-products
+- Metabolic Care Today. "Transitioning patients from injectable to oral incretin-based therapy." 2026 Nov 19. https://www.docwirenews.com/videos/transitioning-patients-from-injectable-to-oral-incretin-based-therapy
+- The Downsized. Downsized Live NYC Tour, featured guest. 2026 Oct 14. https://www.youtube.com/watch?v=ZvJfI_sqZ0A
 - Metabolic Care Today. "ADA 2026 obesity drug updates: Retatrutide, CagriSema, and oral GLP-1s." 2026 Jul. https://www.docwirenews.com/post/ada-2026-obesity-drug-updates-retatrutide-cagrisema-and-oral-glp-1s
+- Metabolic Care Today. "Oral agents, lean mass, and long-term therapy: What clinicians must consider." Video conversation with Michael A. Nauck, MD. 2026 Mar 5. https://www.docwirenews.com/videos/oral-agents-lean-mass-and-long%e2%80%91term-therapy-what-clinicians-must-consider
+- Metabolic Care Today. "The new wave of obesity injectables: Making sense of the clinical data." Video conversation with Michael A. Nauck, MD. 2026 Mar 2. https://www.docwirenews.com/videos/the-new-wave-of-obesity-injectables-making-sense-of-the-clinical-data
+- Metabolic Care Today. "Understanding mechanisms: How to match obesity therapies to the right patient." Video conversation with Michael A. Nauck, MD. 2026 Feb 25. https://www.docwirenews.com/videos/understanding-mechanisms-how-to-match-obesity-therapies-to-the-right-patient
 - Endocrine News Podcast. "Compounded obesity medications." 2025 Dec. https://www.endocrine.org/podcast/enp107
 - New York Post. "This dangerous condition can sneak up on you: how GLP-1 drugs can help." 2026 Jan. https://nypost.com/2026/01/19/health/dangerous-condition-can-sneak-up-on-you-how-glp-1-drugs-can-help/
 - ClearView Convos. "The emerging obesity landscape." 2025 Dec. https://www.youtube.com/watch?v=FrRb7SOi50k
@@ -331,15 +336,23 @@ Co-founded Wharton's first health care club to provide undergraduates exposure t
 
 ## News Article Interviews
 
+- Medscape. "Clinicians welcome Glemway, a new injectable weight-management option." 2026 Dec 21. https://www.medscape.com/viewarticle/clinicians-welcome-glemway-new-injectable-weight-management-2026a1001df9
+- ABC News. "FDA approves Novo Nordisk's next-generation combination GLP-1, amylin weight loss drug." 2026 Dec 18. https://abcnews.com/Health/fda-approves-novo-nordisks-generation-combination-glp-1/story?id=139015329
+- Newsweek. "FDA approves new diabetes pill: How it compares with Ozempic." 2026 Dec 12. https://www.newsweek.com/fda-approves-foundayo-diabetes-pill-ozempic-comparison-12819543
 - The Rheumatologist. "GLP-1 receptor agonists in rheumatology update." 2026 Nov 11. https://www.the-rheumatologist.org/article/glp-1-receptor-agonists-in-rheumatology-update/
+- ACR Convergence Today. "Experts to elaborate on role of GLP-1 RAs in rheumatology, including weight-independent benefits." 2026 Nov 7. https://www.acrconvergencetoday.org/experts-to-elaborate-on-role-of-glp-1-ras-in-rheumatology-including-weight-independent-benefits/
 - Medscape. "Shifting the weight-loss focus: More than pounds lost." 2026 Sep 8. https://www.medscape.com/viewarticle/shifting-focus-weight-loss-quality-and-quantity-both-matter-2026a1000x84
+- Medscape. "GLP-1s: Is there a 'best' GLP-1 injection site?" 2026 Aug 25. https://www.medscape.com/viewarticle/glp-1s-there-best-glp-1-injection-site-2026a1000tkk
 - Medscape. "Retatrutide expanded access draws mixed clinician views." 2026 Aug 5. https://www.medscape.com/viewarticle/retatrutide-expanded-access-draws-mixed-clinician-views-2026a1000qn1
+- Everyday Health. "Can a GLP-1 improve insulin resistance?" 2026 Jul 27. https://www.everydayhealth.com/type-2-diabetes/can-glp-1-reset-insulin-resistance/
 - Medscape. "Ginger dietary supplement may ease GLP-1-related nausea." 2026 Apr 14. https://www.medscape.com/viewarticle/ginger-dietary-supplement-may-ease-glp-1-related-nausea-2026a1000bk9
 - Reuters. "Americans want weight-loss pills for cost and convenience." 2026 Apr 6. https://www.reuters.com/business/healthcare-pharmaceuticals/americans-want-weight-loss-pills-cost-convenience-2026-04-06/
 - Forbes Health. "Wegovy 'HD' dose is here: how to find GLP-1 medications and compare costs." 2026 Apr. https://www.forbes.com/health/weight-loss/wegovy-hd-dose-find-glp1-medications-compare-costs-lmandp5/
+- NYU Langone Physician Focus. "Obesity as a chronic disease: Preparing primary care for the GLP-1 era." 2026 Feb 5. https://physicianfocus.nyulangone.org/obesity-as-a-chronic-disease-preparing-primary-care-for-the-glp-1-era/
 - HCPLive. "GLP-1 discontinuation results in significant weight regain, with Michael Weintraub, MD." 2026 Jan. https://www.hcplive.com/view/glp-1-discontinuation-results-in-significant-weight-regain-with-michael-weintraub-md
 - The Verge. "The wellness wild west is back on its bullshit with unapproved weight loss drugs." 2025 Dec. https://www.theverge.com/column/846406/optimizer-wellness-wild-west-glp-3-retatrutide
 - Medscape. "Over half regain weight after stopping GLP-1s." 2025 Nov. https://www.medscape.com/viewarticle/over-half-regain-weight-after-stopping-glp-1s-2025a1000vmt
+- MedCentral. "New obesity guidance offers pharmacological algorithm for GLP-1 use." 2025 Oct 7. https://www.medcentral.com/endocrinology/obesity/new-obesity-guidance-offers-pharmacological-algorithm-for-glp-1-use
 - CNBC News. "Eli Lilly pill outperforms Novo Nordisk's oral drug in head-to-head diabetes trial." 2025 Sep. https://www.cnbc.com/2025/09/17/eli-lilly-obesity-pill-beats-novo-nordisk-drug-in-diabetes-trial-.html
 - NBC News. "FDA warns about unapproved thyroid pills, says it'll ensure access." 2025 Aug. https://www.nbcnews.com/health/health-news/fda-warns-unapproved-thyroid-pills-says-ll-ensure-access-rcna224972
 - STAT News. "Eli Lilly's very bad day." 2025 Aug. https://www.statnews.com/2025/08/08/biotech-news-tune-layoffs-eli-lilly-mrna-cuts/
@@ -383,15 +396,26 @@ The Pituitary Society, 2021 – present
 # Press and media appearances (complete list, newest first)
 
 ### 2026
+- 2026-12-21: Medscape. "Clinicians Welcome Glemway, a New Injectable Weight-Management Option". https://www.medscape.com/viewarticle/clinicians-welcome-glemway-new-injectable-weight-management-2026a1001df9
+- 2026-12-18: ABC News. "FDA approves Novo Nordisk's next-generation combination GLP-1, amylin weight loss drug". https://abcnews.com/Health/fda-approves-novo-nordisks-generation-combination-glp-1/story?id=139015329
+- 2026-12-12: Newsweek. "FDA Approves New Diabetes Pill: How It Compares With Ozempic". https://www.newsweek.com/fda-approves-foundayo-diabetes-pill-ozempic-comparison-12819543
 - 2026-12-10: Metabolic Care Today. "What Clinicians Need to Know About Compounding and Microdosing GLP-1 Products". https://www.docwirenews.com/videos/what-clinicians-need-to-know-about-compounding-and-microdosing-glp-1-products
+- 2026-11-19: Metabolic Care Today. "Transitioning Patients From Injectable to Oral Incretin-Based Therapy". https://www.docwirenews.com/videos/transitioning-patients-from-injectable-to-oral-incretin-based-therapy
 - 2026-11-11: The Rheumatologist. "GLP-1 Receptor Agonists in Rheumatology Update". https://www.the-rheumatologist.org/article/glp-1-receptor-agonists-in-rheumatology-update/
-- 2026-10-14: The Downsized. "Downsized Live NYC Tour" (featured guest, live event, New York).
+- 2026-11-07: ACR Convergence Today. "Experts to Elaborate on Role of GLP-1 RAs in Rheumatology, Including Weight-Independent Benefits". https://www.acrconvergencetoday.org/experts-to-elaborate-on-role-of-glp-1-ras-in-rheumatology-including-weight-independent-benefits/
+- 2026-10-14: The Downsized. "Downsized Live NYC Tour" (featured guest, live event, New York). https://www.youtube.com/watch?v=ZvJfI_sqZ0A
 - 2026-09-08: Medscape. "Shifting the Weight-Loss Focus: More Than Pounds Lost". https://www.medscape.com/viewarticle/shifting-focus-weight-loss-quality-and-quantity-both-matter-2026a1000x84
+- 2026-08-25: Medscape. "GLP-1s: Is There a 'Best' GLP-1 Injection Site?". https://www.medscape.com/viewarticle/glp-1s-there-best-glp-1-injection-site-2026a1000tkk
 - 2026-08: Medscape. "Retatrutide Expanded Access Draws Mixed Clinician Views". https://www.medscape.com/viewarticle/retatrutide-expanded-access-draws-mixed-clinician-views-2026a1000qn1
+- 2026-07-27: Everyday Health. "Can a GLP-1 Improve Insulin Resistance?". https://www.everydayhealth.com/type-2-diabetes/can-glp-1-reset-insulin-resistance/
 - 2026-07: Metabolic Care Today. "ADA 2026 Obesity Drug Updates: Retatrutide, CagriSema, and Oral GLP-1s". https://www.docwirenews.com/post/ada-2026-obesity-drug-updates-retatrutide-cagrisema-and-oral-glp-1s
 - 2026-04: Forbes. "Wegovy 'HD' Dose Is Here: How To Find GLP-1 Medications And Compare Costs". https://www.forbes.com/health/weight-loss/wegovy-hd-dose-find-glp1-medications-compare-costs-lmandp5/
 - 2026-04: Medscape. "Ginger Dietary Supplement May Ease GLP-1-Related Nausea". https://www.medscape.com/viewarticle/ginger-dietary-supplement-may-ease-glp-1-related-nausea-2026a1000bk9
 - 2026-04: Reuters. "Americans want weight-loss pills for cost and convenience". https://www.reuters.com/business/healthcare-pharmaceuticals/americans-want-weight-loss-pills-cost-convenience-2026-04-06/
+- 2026-03-05: Metabolic Care Today. "Oral Agents, Lean Mass, and Long-Term Therapy: What Clinicians Must Consider". https://www.docwirenews.com/videos/oral-agents-lean-mass-and-long%e2%80%91term-therapy-what-clinicians-must-consider
+- 2026-03-02: Metabolic Care Today. "The New Wave of Obesity Injectables: Making Sense of the Clinical Data". https://www.docwirenews.com/videos/the-new-wave-of-obesity-injectables-making-sense-of-the-clinical-data
+- 2026-02-25: Metabolic Care Today. "Understanding Mechanisms: How to Match Obesity Therapies to the Right Patient". https://www.docwirenews.com/videos/understanding-mechanisms-how-to-match-obesity-therapies-to-the-right-patient
+- 2026-02-05: NYU Langone Physician Focus. "Obesity as a Chronic Disease: Preparing Primary Care for the GLP-1 Era". https://physicianfocus.nyulangone.org/obesity-as-a-chronic-disease-preparing-primary-care-for-the-glp-1-era/
 - 2026-01: New York Post. "This dangerous condition can sneak up on you: how GLP-1 drugs can help". https://nypost.com/2026/01/19/health/dangerous-condition-can-sneak-up-on-you-how-glp-1-drugs-can-help/
 - 2026-01: HCPLive. "GLP-1 Discontinuation Results in Significant Weight Regain, With Michael Weintraub, MD". https://www.hcplive.com/view/glp-1-discontinuation-results-in-significant-weight-regain-with-michael-weintraub-md
 - 2026-01: The Verge. "The wellness wild west is back on its bullshit with unapproved weight loss drugs". https://www.theverge.com/column/846406/optimizer-wellness-wild-west-glp-3-retatrutide
@@ -401,6 +425,7 @@ The Pituitary Society, 2021 – present
 - 2025-12: The Downsized. "Interview on weight management strategies". https://www.youtube.com/watch?v=lCxSKE1pDW0
 - 2025-12: Endocrine News Podcast. "Compounded Obesity Medications". https://www.endocrine.org/podcast/enp107
 - 2025-11: Medscape. "Over half regain weight after stopping GLP-1s". https://www.medscape.com/viewarticle/over-half-regain-weight-after-stopping-glp-1s-2025a1000vmt?form=fpf
+- 2025-10-07: MedCentral. "New Obesity Guidance Offers Pharmacological Algorithm for GLP-1 Use". https://www.medcentral.com/endocrinology/obesity/new-obesity-guidance-offers-pharmacological-algorithm-for-glp-1-use
 - 2025-10: Metabolic Care Today. "Complex obesity care management". https://www.docwirenews.com/post/clinical-challenge-tackling-obesity-to-unlock-better-outcomes-in-complex-patients
 - 2025-10: Metabolic Care Today. "EASO treatment guidelines". https://www.docwirenews.com/post/new-easo-framework-for-treating-obesity-shifts-focus-from-weight-to-health
 - 2025-09: Sirius XM Doctor Radio. "Interview on the Men's Health Show". 
