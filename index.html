@@ -962,12 +962,21 @@
             line-height: 1.22;
             letter-spacing: -0.005em;
         }
-        .post-figure, .post-cite {
+        .post-cite {
             width: 100%;
             border: 1px solid var(--rule);
             background: var(--figure-bg);
         }
-        .post-figure { aspect-ratio: 4 / 3; }
+        .post-figure { width: 100%; margin: 0; display: flex; flex-direction: column; gap: 8px; align-self: stretch; flex: 1 1 auto; }
+        .post-figure-frame {
+            flex: 1 1 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            border: 1px solid var(--rule);
+            background: #ffffff;
+        }
         @supports (grid-template-rows: subgrid) {
             .post {
                 display: grid;
@@ -979,8 +988,11 @@
             .post-cite { height: 100%; }
             .post .more { align-self: end; }
         }
-        .post-figure img { display: block; width: 100%; height: 100%; object-fit: cover; }
-        [data-theme="dark"] .post-figure img { filter: brightness(0.9); }
+        .post-figure-frame img { display: block; width: auto; height: auto; max-width: 100%; max-height: 360px; }
+        [data-theme="dark"] .post-figure-frame { filter: brightness(0.9); }
+        .post-figure figcaption { font-size: 11.5px; line-height: 1.45; color: var(--muted); }
+        .post-figure figcaption a { color: inherit; text-decoration: underline; text-decoration-color: var(--rule-strong); text-underline-offset: 2px; }
+        .post-figure figcaption a:hover { color: var(--ink); }
         .post-cite {
             display: flex;
             flex-direction: column;
@@ -1760,11 +1772,10 @@
                 <article class="post">
                     <p class="post-meta"><span class="post-platform">LinkedIn</span> <span aria-hidden="true">·</span> December 2026</p>
                     <h3 class="post-title">Insulin Dose Reduction When Starting a <span class="nb">GLP-1</span></h3>
-                    <div class="post-cite">
-                        <p class="post-cite-label">Diabetes Care <span aria-hidden="true">·</span> 2027 Standards of Care</p>
-                        <p class="post-cite-title">Pharmacologic Approaches to Glycemic Treatment</p>
-                        <p class="post-cite-source">American Diabetes Association <span aria-hidden="true">·</span> Section&nbsp;9, Table&nbsp;9.3 <span aria-hidden="true">·</span> December 2026</p>
-                    </div>
+                    <figure class="post-figure">
+                        <a class="post-figure-frame" href="https://www.linkedin.com/feed/update/urn:li:activity:7541551655016767488/" target="_blank" rel="noopener"><img src="images/post-insulin-dose-glp1.jpg" alt="Infographic of empiric basal and bolus insulin dose reductions when starting a GLP-1 in type 2 diabetes, adapted from the ADA Standards of Care 2027, Table 9.3" width="800" height="1000" loading="lazy" decoding="async"></a>
+                        <figcaption>Adapted from <a href="https://doi.org/10.2337/dc27-S009" target="_blank" rel="noopener">ADA Standards of Care 2027, Table&nbsp;9.3</a> <span aria-hidden="true">·</span> Diabetes Care</figcaption>
+                    </figure>
                     <p class="post-text">Starting a GLP-1 in someone with type 2 diabetes on insulin? How much should you reduce the insulin?<br><br>A new table is now in the 2027 ADA Standards of Care with specific guidance on empiric basal and bolus insulin dose reductions based on baseline glycemic control and hypoglycemia risk.<br><br>Notably, greater reductions in bolus insulin than basal insulin are suggested, given the disproportionate impact of GLP-1 treatment on postprandial hyperglycemia.<br><br>Also these are starting points, short follow-up and individualized modifications will be needed.</p>
                     <p class="post-stats">44K+ impressions <span aria-hidden="true">·</span> 355 reactions</p>
                     <a class="more" href="https://www.linkedin.com/feed/update/urn:li:activity:7541551655016767488/" target="_blank" rel="noopener">Read full post <span aria-hidden="true">→</span></a>
@@ -1772,11 +1783,10 @@
                 <article class="post">
                     <p class="post-meta"><span class="post-platform">X</span> <span aria-hidden="true">·</span> December 2026</p>
                     <h3 class="post-title">Weight Regain After Stopping a <span class="nb">GLP-1</span></h3>
-                    <div class="post-cite">
-                        <p class="post-cite-label">Endocrinology, Diabetes &amp; Metabolism <span aria-hidden="true">·</span> Meta-analysis</p>
-                        <p class="post-cite-title">Weight Regain Trajectories After Discontinuation of Semaglutide or Tirzepatide</p>
-                        <p class="post-cite-source">Bayesian longitudinal meta-analysis <span aria-hidden="true">·</span> Published September 2026</p>
-                    </div>
+                    <figure class="post-figure">
+                        <a class="post-figure-frame" href="https://x.com/MWeintraubMD/status/2127760612973228462" target="_blank" rel="noopener"><img src="images/post-weight-regain-after-glp1.jpg" alt="Line chart of the modelled probability of regaining at least half of the lost weight, or returning to baseline weight, by months after stopping semaglutide or tirzepatide" width="742" height="511" loading="lazy" decoding="async"></a>
+                        <figcaption>Figure&nbsp;2 from <a href="https://doi.org/10.1002/edm2.70325" target="_blank" rel="noopener">Kow et al., Endocrinology, Diabetes &amp; Metabolism, 2026</a> <span aria-hidden="true">·</span> <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC&nbsp;BY&nbsp;4.0</a></figcaption>
+                    </figure>
                     <p class="post-text">What happens to weight after stopping a GLP-1?<br><br>50% of the initial weight loss is projected to be regained by 7.5 months, according to a model based on clinical trials.<br><br>The weight returns to baseline by 15 months.<br><br>Results were similar between semaglutide and tirzepatide.<br><br>More work has to be done to improve accessibility, tolerability, ease of long-term use of obesity treatment.</p>
                     <p class="post-stats">21K+ views <span aria-hidden="true">·</span> 158 likes</p>
                     <a class="more" href="https://x.com/MWeintraubMD/status/2127760612973228462" target="_blank" rel="noopener">View post <span aria-hidden="true">→</span></a>
@@ -1784,11 +1794,10 @@
                 <article class="post">
                     <p class="post-meta"><span class="post-platform">LinkedIn</span> <span aria-hidden="true">·</span> December 2026</p>
                     <h3 class="post-title">Bone Density Testing and Weight Loss</h3>
-                    <div class="post-cite">
-                        <p class="post-cite-label">Diabetes Care <span aria-hidden="true">·</span> 2027 Standards of Care</p>
-                        <p class="post-cite-title">Comprehensive Medical Evaluation and Assessment of Comorbidities</p>
-                        <p class="post-cite-source">American Diabetes Association <span aria-hidden="true">·</span> Section&nbsp;4, Table&nbsp;4.4 <span aria-hidden="true">·</span> December 2026</p>
-                    </div>
+                    <figure class="post-figure">
+                        <a class="post-figure-frame" href="https://www.linkedin.com/feed/update/urn:li:activity:7541180439630274561/" target="_blank" rel="noopener"><img src="images/post-bone-density-weight-loss.jpg" alt="Infographic of who should receive bone mineral density testing, adapted from the ADA Standards of Care 2027, Table 4.4" width="800" height="1000" loading="lazy" decoding="async"></a>
+                        <figcaption>Adapted from <a href="https://doi.org/10.2337/dc27-S004" target="_blank" rel="noopener">ADA Standards of Care 2027, Table&nbsp;4.4</a> <span aria-hidden="true">·</span> Diabetes Care</figcaption>
+                    </figure>
                     <p class="post-text">Who receiving GLP1 medicines should get a DXA scan to evaluate bone density?<br><br>The 2027 ADA Standards of Care newly added &ldquo;substantial or rapid weight loss&rdquo; to its list of risk factors warranting bone mineral density testing in postmenopausal women and men &ge;50 years with diabetes.<br><br>Weight loss regardless of the treatment (diet, medicine, bariatric surgery) can lead to decreased bone density and potentially to increased fracture risk.<br><br>As increasingly greater weight loss is attainable with obesity medications, we must screen patients and optimize skeletal health through calcium and vitamin D intake, and weight-bearing exercise.</p>
                     <p class="post-stats">15K+ impressions <span aria-hidden="true">·</span> 159 reactions</p>
                     <a class="more" href="https://www.linkedin.com/feed/update/urn:li:activity:7541180439630274561/" target="_blank" rel="noopener">Read full post <span aria-hidden="true">→</span></a>
@@ -1796,11 +1805,10 @@
                 <article class="post">
                     <p class="post-meta"><span class="post-platform">X</span> <span aria-hidden="true">·</span> December 2026</p>
                     <h3 class="post-title"><span class="nb">GLP-1</span> Medicines in Type&nbsp;1 Diabetes</h3>
-                    <div class="post-cite">
-                        <p class="post-cite-label">Diabetes Technology &amp; Therapeutics <span aria-hidden="true">·</span> Meta-analysis</p>
-                        <p class="post-cite-title">Semaglutide and Tirzepatide in Adults with Type 1 Diabetes</p>
-                        <p class="post-cite-source">Systematic review and single-arm meta-analysis <span aria-hidden="true">·</span> Published December 13, 2026</p>
-                    </div>
+                    <figure class="post-figure">
+                        <a class="post-figure-frame" href="https://x.com/MWeintraubMD/status/2133585518675816709" target="_blank" rel="noopener"><img src="images/post-glp1-type1-diabetes.jpg" alt="Graphical abstract of a systematic review and single-arm meta-analysis of semaglutide or tirzepatide in adults with type 1 diabetes" width="779" height="650" loading="lazy" decoding="async"></a>
+                        <figcaption>Graphical abstract from <a href="https://doi.org/10.1177/15209156261510520" target="_blank" rel="noopener">Chiappa et al., Diabetes Technology &amp; Therapeutics, 2026</a></figcaption>
+                    </figure>
                     <p class="post-text">GLP-1s in type 1 diabetes: a new meta-analysis of semaglutide and tirzepatide<br><br>HbA1c: -0.61%<br>Time in range: +9.9%<br>Body weight: -10.7%<br>Total daily insulin: -16.7 units/day<br><br>These are before-and-after changes. No control arm, mostly observational cohorts. Certainty of evidence: very low.<br><br>Results from 14 studies: 8 with semaglutide 7 with tirzepatide<br>4 RCTs, 10 observational<br><br>No increased adverse events i.e., severe hypoglycemia or DKA. But numbers are small<br><br>In patients who are already at baseline higher risk of cardiovascular events, GLP1s as adjunct to insulin demonstrate multiple benefits.</p>
                     <p class="post-stats">6.8K+ views <span aria-hidden="true">·</span> 120 likes</p>
                     <a class="more" href="https://x.com/MWeintraubMD/status/2133585518675816709" target="_blank" rel="noopener">View post <span aria-hidden="true">→</span></a>
