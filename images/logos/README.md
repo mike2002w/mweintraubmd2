@@ -1,28 +1,29 @@
 # Outlet logos
 
-Self-hosted SVGs for the "In the News" press grid and other press surfaces.
+Self-hosted logo files for the "As featured in" strips on the homepage and the press page.
 
-## Why files, not hotlinks or inline SVG
+## Why files, not hotlinks
 
-Previously the NBC logo was hotlinked from Wikipedia's CDN, which started returning HTTP 429 (rate limited). Self-hosted SVGs are stable, cacheable, and don't break when someone else's CDN changes policy.
+The NBC logo was once hotlinked from Wikipedia's CDN, which started returning HTTP 429 (rate limited). Self-hosted files are stable and cacheable.
 
-## Add a new outlet
+## How the strips use them
 
-1. Drop an SVG into this directory (`outlet-name.svg`). Prefer SVG over PNG/JPG — crisp at any size, tiny file size.
-2. Reference it in HTML:
-   ```html
-   <a href="press.html" class="press-logo" aria-label="Featured on Outlet Name">
-     <img src="images/logos/outlet-name.svg" alt="Outlet Name" loading="lazy">
-   </a>
-   ```
-3. The `.press-logo` wrapper handles hover state + sizing. No per-logo CSS needed.
+```html
+<div class="outlets-logos">
+  <img src="images/logos/outlet-name.svg" alt="Outlet Name" width="90" height="20" style="--h:20" decoding="async">
+</div>
+```
+
+- `--h` is the display height in pixels on desktop. Phones scale it down automatically. Set `width` and `height` to the matching display size so the page does not shift while loading.
+- The stylesheet shows every logo in one ink tone (white in dark mode) and reveals the original colours on hover in light mode. No per-logo CSS is needed.
+- Wordmarks are cropped to the ink, so pick `--h` by eye: about 16 to 21 for a single line of capitals, 30 to 33 for two-line or boxed marks, 38 to 44 for the NBC and CNBC marks.
 
 ## Sources
 
-- `nbc.svg` — NBC peacock, downloaded from Wikimedia Commons (NBC logo file). Trademark: NBCUniversal.
-- `cnbc.svg` — CNBC wordmark, downloaded from Wikimedia Commons. Trademark: NBCUniversal. (Not currently rendered on the site; available for future use.)
-- `time.svg`, `medscape.svg`, `wired.svg` — stylized text wordmarks (own composition). Readable at small sizes; can be swapped for an outlet's official SVG at any time without touching the HTML.
+- `nbc.svg`, `cnbc.svg`: official marks from Wikimedia Commons. Trademark: NBCUniversal.
+- `docwire.png`: the DocWire News logo with a transparent background, made from `docwire.jpg`.
+- `time.svg`, `reuters.svg`, `cbs.svg`, `stat.svg`, `forbes.svg`, `medscape.svg`, `wired.svg`: stylized text wordmarks (own composition, not the outlets' official artwork). The letters are stored as outlines, so they look the same on every device and need no fonts. Any of them can be swapped for an outlet's official SVG without touching the HTML, apart from adjusting `--h`.
 
 ## Fair-use note
 
-"As seen on / featured in" use of third-party marks to state a factual claim (the outlet actually covered us) is generally considered nominative fair use. Use each outlet's unmodified official logo where possible and do not imply endorsement beyond mention.
+"Featured in" use of third-party marks to state a factual claim (the outlet covered Dr. Weintraub) is generally considered nominative fair use. Do not imply endorsement beyond the mention.
